@@ -51,7 +51,7 @@ Frontend runs at `http://localhost:3000`.
   npm run build
   ```
 
-## Deployment on Vercel (Frontend + FastAPI Backend)
+## Deployment on Vercel (Frontend + FastAPI Backen
 
 You can deploy **both** `backend/` and `frontend/` on Vercel:
 
